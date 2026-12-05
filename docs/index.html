@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><meta name="theme-color" content="#0b1424"><title>SENTINEL FX · 원화 기준 환율</title><link rel="stylesheet" href="./src/fx/style.css"></head>
+<body><header><div class="bar"><b class="brand"><i aria-hidden="true">∿</i> SENTINEL <em>FX</em></b><nav aria-label="데이터 모드"><button data-mode="DEMO" aria-pressed="true">DEMO</button><button data-mode="FIXTURE" aria-pressed="false">FIXTURE</button><button data-mode="LIVE" aria-pressed="false">LIVE</button><button data-mode="AUDIT" aria-pressed="false">검증 센터</button></nav></div></header>
+<main><div class="heading title"><h1>원화 기준 환율</h1><span id="context">합성 환율 · DEMO</span></div><div id="message" role="status"></div>
+<div id="demo"><p id="basis"></p><div id="cards" role="group" aria-label="통화 선택"></div>
+<section id="calculator"><h2>원화 환산 계산기</h2><p id="applied">적용할 환율 없음</p><div class="conversion"><div><label for="amount" id="amount-label">외화 금액</label><div class="amount-box"><input id="amount" inputmode="decimal" type="text" autocomplete="off" placeholder="금액 입력"><span id="amount-unit"></span></div></div><div aria-live="polite"><small>원화 환산액</small><output id="won" for="amount">적용할 환율 없음</output><p id="formula"></p></div></div></section>
+<section class="replay"><div class="heading"><div><h2>이틀 기록 재생</h2><p id="count" aria-live="polite"></p></div><div class="actions"><button id="run">이틀 기록 재생</button><button id="reset">재생 기록 초기화</button></div></div><p id="flow"></p><details id="steps"></details><h3 id="dailyTitle"></h3><div id="daily"></div></section>
+<div class="panels"><section class="chart-panel"><div class="heading"><h2>30일 합성 추이</h2><span id="range"></span></div><h3 id="detail"></h3><canvas role="img" id="chart"></canvas><div id="stats"></div><details id="history"></details></section>
+<section class="meta-panel"><h2>선택 통화 정보</h2><dl id="metadata"></dl></section></div>
+</div>
+<section id="other" hidden></section></main><script type="module" src="./src/fx/view.mjs"></script></body></html>
+

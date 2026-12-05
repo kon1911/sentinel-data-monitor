@@ -1,0 +1,11 @@
+{
+  "name": "sentinel-data-monitor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:inputs": "node scripts/check-inputs.mjs",
+    "collect:weather": "node scripts/collect-live.mjs",
+    "start": "node scripts/serve-fx.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

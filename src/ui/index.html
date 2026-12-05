@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SENTINEL DATA | 서울 기온</title><link rel="stylesheet" href="/style.css"></head>
+<body><main><header><b>SENTINEL DATA</b><button id="refresh">현재 기온 새로고침</button></header>
+<h1>서울 현재 기온</h1><p>Open-Meteo 기상 모델 기반 기온 · 서울시청 좌표 기준</p>
+<p aria-live="polite" id="status">기록을 불러오는 중입니다.</p>
+<section><h2>마지막 정상값</h2><strong id="value">—</strong><dl id="meta"></dl></section>
+<section><h2>관측값 대조</h2><div id="compare">데이터 없음</div></section>
+<section><h2>첫 번째 실제 기록 후보</h2><p>플랫폼 영수증 확인 상태 <b>PENDING</b></p><pre id="candidate">데이터 없음</pre><button id="copy" disabled>대조용 JSON 복사</button><span id="copied" role="status"></span></section></main><script type="module" src="/view.mjs"></script></body></html>

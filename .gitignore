@@ -1,0 +1,13 @@
+work/
+dist/
+node_modules/
+.env*
+*.log
+data/live/
+docs/*
+!docs/index.html
+!docs/.nojekyll
+!docs/src/
+!docs/assets/
+!docs/data/
+!docs/audit/
